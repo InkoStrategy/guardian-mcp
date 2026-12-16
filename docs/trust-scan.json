@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-15T08:01:03.812Z",
+ "generatedAt": "2026-12-16T08:01:14.048Z",
  "source": "OKX.AI marketplace (onchainos agent service-match), paid A2MCP services",
  "method": "One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.",
  "totals": {
-  "services": 68,
-  "challenge": 40,
+  "services": 67,
+  "challenge": 39,
   "allow": 22,
-  "warn": 18,
+  "warn": 17,
   "deny": 0,
   "no_challenge": 28,
   "unreachable": 0,
   "invalid": 0
  },
  "reasons": {
-  "fresh_recipient": 10,
+  "fresh_recipient": 9,
   "eip712_domain_mismatch": 6,
   "endpoint_domain_suspicious": 1,
   "multiple_payees": 1
@@ -439,53 +439,6 @@
      "listed": "10000"
     },
     "payTo": "0xB4CB25019c18c7F1663150e249AEEABcaB67fbC6",
-    "entries": 1
-   }
-  },
-  {
-   "sid": 31680,
-   "service": "Website Growth Audit",
-   "asp": "Revel",
-   "aspAgentId": "4750",
-   "endpoint": "https://tryrevel.xyz/api/mcp",
-   "listed": {
-    "feeAmount": 0.35,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "POST",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "WARN",
-   "reasons": [
-    "fresh_recipient"
-   ],
-   "summary": "Payment of 0.35 USDT0 (350000) on xlayer to 0xA7a2…4591 for tryrevel.xyz (accepts[0], exact). WARN: fresh_recipient.",
-   "findings": [
-    {
-     "code": "fresh_recipient",
-     "severity": "WARN",
-     "subject": "payTo",
-     "message": "0xA7a2a00D24982c9eBeB16effFd58cEB5DfC94591 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
-    }
-   ],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "350000",
-     "human": "0.35",
-     "listed": "350000"
-    },
-    "payTo": "0xA7a2a00D24982c9eBeB16effFd58cEB5DfC94591",
     "entries": 1
    }
   },
@@ -1132,44 +1085,6 @@
    }
   },
   {
-   "sid": 42126,
-   "service": "Contract DeepLint — Deep Contract Static Analysis",
-   "asp": "TokenLens Research",
-   "aspAgentId": "15135",
-   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/deep-lint",
-   "listed": {
-    "feeAmount": 0.05,
-    "feeToken": null,
-    "symbol": null
-   },
-   "http": {
-    "method": "MCP tools/call contract_deep_lint",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "ALLOW",
-   "reasons": [],
-   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
-   "findings": [],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "50000",
-     "human": "0.05",
-     "listed": "50000"
-    },
-    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
-    "entries": 1
-   }
-  },
-  {
    "sid": 36980,
    "service": "Crypto analysis team",
    "asp": "玄学交易师 · StarTrade",
@@ -1204,6 +1119,44 @@
      "listed": "100000"
     },
     "payTo": "0xfcA39c788199A0De3FE5569d16C5091B980b3b1a",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 42126,
+   "service": "Contract DeepLint — Deep Contract Static Analysis",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/deep-lint",
+   "listed": {
+    "feeAmount": 0.05,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "MCP tools/call contract_deep_lint",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "50000",
+     "human": "0.05",
+     "listed": "50000"
+    },
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
     "entries": 1
    }
   },
@@ -1804,23 +1757,6 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 33683,
-   "service": "Stablecoin Peg Risk API",
-   "asp": "QTrade DeFi Intelligence",
-   "aspAgentId": "5570",
-   "endpoint": "https://api.qtrade.top/okx/defi/stablecoin-peg",
-   "listed": {
-    "feeAmount": 0.02,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "GET",
-    "status": 405
-   },
-   "probe": "no_payment_challenge"
-  },
-  {
    "sid": 44346,
    "service": "Token Risk Scan",
    "asp": "Qodnai Intelligence",
@@ -1838,13 +1774,13 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 41549,
-   "service": "Luc Daily Asset Brief",
-   "asp": "Luc Intelligence",
-   "aspAgentId": "14801",
-   "endpoint": "https://intelligence.lucxu.com/v1/daily-asset-brief",
+   "sid": 33683,
+   "service": "Stablecoin Peg Risk API",
+   "asp": "QTrade DeFi Intelligence",
+   "aspAgentId": "5570",
+   "endpoint": "https://api.qtrade.top/okx/defi/stablecoin-peg",
    "listed": {
-    "feeAmount": 0.1,
+    "feeAmount": 0.02,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
@@ -1860,6 +1796,23 @@
    "asp": "Luc Intelligence",
    "aspAgentId": "14801",
    "endpoint": "https://intelligence.lucxu.com/v1/trend-state",
+   "listed": {
+    "feeAmount": 0.1,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "GET",
+    "status": 405
+   },
+   "probe": "no_payment_challenge"
+  },
+  {
+   "sid": 41549,
+   "service": "Luc Daily Asset Brief",
+   "asp": "Luc Intelligence",
+   "aspAgentId": "14801",
+   "endpoint": "https://intelligence.lucxu.com/v1/daily-asset-brief",
    "listed": {
     "feeAmount": 0.1,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1991,13 +1944,13 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 33719,
-   "service": "Open Interest Anomaly API",
+   "sid": 33720,
+   "service": "Long Short Crowding API",
    "asp": "QTrade Market Pulse",
    "aspAgentId": "5578",
-   "endpoint": "https://api.qtrade.top/okx/market/open-interest-anomaly",
+   "endpoint": "https://api.qtrade.top/okx/market/long-short-crowding",
    "listed": {
-    "feeAmount": 0.02,
+    "feeAmount": 0.01,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
@@ -2008,13 +1961,13 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 33720,
-   "service": "Long Short Crowding API",
+   "sid": 33719,
+   "service": "Open Interest Anomaly API",
    "asp": "QTrade Market Pulse",
    "aspAgentId": "5578",
-   "endpoint": "https://api.qtrade.top/okx/market/long-short-crowding",
+   "endpoint": "https://api.qtrade.top/okx/market/open-interest-anomaly",
    "listed": {
-    "feeAmount": 0.01,
+    "feeAmount": 0.02,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
