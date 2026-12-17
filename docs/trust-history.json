@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-16T08:01:14.048Z",
+ "generatedAt": "2026-12-17T08:01:05.455Z",
  "source": "OKX.AI paid A2MCP services, probed without paying (Pay-Safe trust scan)",
- "latestDate": "2026-12-16",
+ "latestDate": "2026-12-17",
  "snapshots": [
   {
    "date": "2026-09-16",
@@ -1947,6 +1947,29 @@
     "multiple_payees": 1
    },
    "eip712Count": 6
+  },
+  {
+   "date": "2026-12-17",
+   "generatedAt": "2026-12-17T08:01:05.455Z",
+   "totals": {
+    "services": 64,
+    "challenge": 40,
+    "allow": 22,
+    "warn": 18,
+    "deny": 0,
+    "no_challenge": 24,
+    "unreachable": 0,
+    "invalid": 0
+   },
+   "denyCount": 0,
+   "deny": [],
+   "warnCodes": {
+    "fresh_recipient": 9,
+    "eip712_domain_mismatch": 7,
+    "endpoint_domain_suspicious": 1,
+    "multiple_payees": 1
+   },
+   "eip712Count": 7
   }
  ]
 }
