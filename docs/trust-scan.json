@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T09:15:25.220Z",
+ "generatedAt": "2026-12-20T08:01:06.791Z",
  "source": "OKX.AI marketplace (onchainos agent service-match), paid A2MCP services",
  "method": "One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.",
  "totals": {
-  "services": 64,
+  "services": 65,
   "challenge": 41,
   "allow": 22,
   "warn": 19,
   "deny": 0,
-  "no_challenge": 23,
+  "no_challenge": 24,
   "unreachable": 0,
   "invalid": 0
  },
@@ -537,53 +537,6 @@
    }
   },
   {
-   "sid": 40010,
-   "service": "Company Research",
-   "asp": "OkieCat",
-   "aspAgentId": "11265",
-   "endpoint": "https://api.okiecat.cc/v1/services/company-research",
-   "listed": {
-    "feeAmount": 0.05,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "POST",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "WARN",
-   "reasons": [
-    "fresh_recipient"
-   ],
-   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x7347…1826 for api.okiecat.cc (accepts[0], exact). WARN: fresh_recipient.",
-   "findings": [
-    {
-     "code": "fresh_recipient",
-     "severity": "WARN",
-     "subject": "payTo",
-     "message": "0x7347860D9F0e917e4523021Df909C0D1c5D41826 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
-    }
-   ],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "50000",
-     "human": "0.05",
-     "listed": "50000"
-    },
-    "payTo": "0x7347860D9F0e917e4523021Df909C0D1c5D41826",
-    "entries": 1
-   }
-  },
-  {
    "sid": 40012,
    "service": "Smart Money",
    "asp": "OkieCat",
@@ -625,6 +578,53 @@
      "atomic": "30000",
      "human": "0.03",
      "listed": "30000"
+    },
+    "payTo": "0x7347860D9F0e917e4523021Df909C0D1c5D41826",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 40010,
+   "service": "Company Research",
+   "asp": "OkieCat",
+   "aspAgentId": "11265",
+   "endpoint": "https://api.okiecat.cc/v1/services/company-research",
+   "listed": {
+    "feeAmount": 0.05,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "POST",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "WARN",
+   "reasons": [
+    "fresh_recipient"
+   ],
+   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x7347…1826 for api.okiecat.cc (accepts[0], exact). WARN: fresh_recipient.",
+   "findings": [
+    {
+     "code": "fresh_recipient",
+     "severity": "WARN",
+     "subject": "payTo",
+     "message": "0x7347860D9F0e917e4523021Df909C0D1c5D41826 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
+    }
+   ],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "50000",
+     "human": "0.05",
+     "listed": "50000"
     },
     "payTo": "0x7347860D9F0e917e4523021Df909C0D1c5D41826",
     "entries": 1
@@ -989,11 +989,11 @@
    }
   },
   {
-   "sid": 36392,
-   "service": "玄学智慧投研",
+   "sid": 36978,
+   "service": "Candlestick Star",
    "asp": "玄学交易师 · StarTrade",
    "aspAgentId": "7514",
-   "endpoint": "https://x402.0xq.uk/agent1",
+   "endpoint": "https://x402.0xq.uk/agent5",
    "listed": {
     "feeAmount": 0.1,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1027,11 +1027,11 @@
    }
   },
   {
-   "sid": 36978,
-   "service": "Candlestick Star",
+   "sid": 36392,
+   "service": "玄学智慧投研",
    "asp": "玄学交易师 · StarTrade",
    "aspAgentId": "7514",
-   "endpoint": "https://x402.0xq.uk/agent5",
+   "endpoint": "https://x402.0xq.uk/agent1",
    "listed": {
     "feeAmount": 0.1,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1103,11 +1103,11 @@
    }
   },
   {
-   "sid": 35436,
-   "service": "Korea Power Chain Analysis",
+   "sid": 35435,
+   "service": "Korea Defense Chain Analysis",
    "asp": "Asia Pulse",
    "aspAgentId": "5537",
-   "endpoint": "https://asia-pulse.com/okx/chain/power",
+   "endpoint": "https://asia-pulse.com/okx/chain/defense",
    "listed": {
     "feeAmount": 0.1,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1141,11 +1141,11 @@
    }
   },
   {
-   "sid": 35435,
-   "service": "Korea Defense Chain Analysis",
+   "sid": 35436,
+   "service": "Korea Power Chain Analysis",
    "asp": "Asia Pulse",
    "aspAgentId": "5537",
-   "endpoint": "https://asia-pulse.com/okx/chain/defense",
+   "endpoint": "https://asia-pulse.com/okx/chain/power",
    "listed": {
     "feeAmount": 0.1,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1293,24 +1293,24 @@
    }
   },
   {
-   "sid": 33686,
-   "service": "DeFi Opportunity Rank API",
-   "asp": "QTrade DeFi Intelligence",
-   "aspAgentId": "5570",
-   "endpoint": "https://api.qtrade.top/okx/defi/opportunity-rank",
+   "sid": 41735,
+   "service": "Token QuickScan (EVM)",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp",
    "listed": {
-    "feeAmount": 0.03,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
+    "feeAmount": 0.05,
+    "feeToken": null,
+    "symbol": null
    },
    "http": {
-    "method": "POST",
+    "method": "MCP tools/call token_quickscan",
     "status": 402
    },
    "probe": "challenge",
    "verdict": "ALLOW",
    "reasons": [],
-   "summary": "Payment of 0.03 USDT0 (30000) on xlayer to 0x7766…6a02 for api.qtrade.top (accepts[0], exact). No risk rules triggered.",
+   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
    "findings": [],
    "challenge": {
     "network": "eip155:196",
@@ -1322,11 +1322,11 @@
      "canonical": true
     },
     "amount": {
-     "atomic": "30000",
-     "human": "0.03",
-     "listed": "30000"
+     "atomic": "50000",
+     "human": "0.05",
+     "listed": "50000"
     },
-    "payTo": "0x7766C4Ab24A00832EA45afA9691106892d386a02",
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
     "entries": 1
    }
   },
@@ -1365,6 +1365,44 @@
      "listed": "30000"
     },
     "payTo": "0xEBE771d3FC1B9D55E3f36ABC9e9c1c45952bC14d",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 33686,
+   "service": "DeFi Opportunity Rank API",
+   "asp": "QTrade DeFi Intelligence",
+   "aspAgentId": "5570",
+   "endpoint": "https://api.qtrade.top/okx/defi/opportunity-rank",
+   "listed": {
+    "feeAmount": 0.03,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "POST",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.03 USDT0 (30000) on xlayer to 0x7766…6a02 for api.qtrade.top (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "30000",
+     "human": "0.03",
+     "listed": "30000"
+    },
+    "payTo": "0x7766C4Ab24A00832EA45afA9691106892d386a02",
     "entries": 1
    }
   },
@@ -1517,44 +1555,6 @@
      "listed": "100000"
     },
     "payTo": "0xEBE771d3FC1B9D55E3f36ABC9e9c1c45952bC14d",
-    "entries": 1
-   }
-  },
-  {
-   "sid": 41735,
-   "service": "Token QuickScan (EVM)",
-   "asp": "TokenLens Research",
-   "aspAgentId": "15135",
-   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp",
-   "listed": {
-    "feeAmount": 0.05,
-    "feeToken": null,
-    "symbol": null
-   },
-   "http": {
-    "method": "MCP tools/call token_quickscan",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "ALLOW",
-   "reasons": [],
-   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
-   "findings": [],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "50000",
-     "human": "0.05",
-     "listed": "50000"
-    },
-    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
     "entries": 1
    }
   },
@@ -1800,6 +1800,23 @@
    "probe": "no_payment_challenge"
   },
   {
+   "sid": 41590,
+   "service": "Luc Correlation State",
+   "asp": "Luc Intelligence",
+   "aspAgentId": "14801",
+   "endpoint": "https://intelligence.lucxu.com/v1/correlation-state",
+   "listed": {
+    "feeAmount": 0.1,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "GET",
+    "status": 405
+   },
+   "probe": "no_payment_challenge"
+  },
+  {
    "sid": 40595,
    "service": "Token Security Pulse",
    "asp": "Synapse-InfiniteMemos",
@@ -1813,6 +1830,23 @@
    "http": {
     "method": "GET",
     "status": 404
+   },
+   "probe": "no_payment_challenge"
+  },
+  {
+   "sid": 32686,
+   "service": "URL Drain Risk API",
+   "asp": "QTrade Guard",
+   "aspAgentId": "3884",
+   "endpoint": "https://api.qtrade.top/okx/url-drain-risk",
+   "listed": {
+    "feeAmount": 0.02,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "GET",
+    "status": 405
    },
    "probe": "no_payment_challenge"
   },
@@ -1834,13 +1868,30 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 32686,
-   "service": "URL Drain Risk API",
+   "sid": 32683,
+   "service": "Address Trust Check API",
    "asp": "QTrade Guard",
    "aspAgentId": "3884",
-   "endpoint": "https://api.qtrade.top/okx/url-drain-risk",
+   "endpoint": "https://api.qtrade.top/okx/address-trust",
    "listed": {
-    "feeAmount": 0.02,
+    "feeAmount": 0.01,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "GET",
+    "status": 405
+   },
+   "probe": "no_payment_challenge"
+  },
+  {
+   "sid": 41527,
+   "service": "Token Risk Gate",
+   "asp": "Sharkflow Token Risk",
+   "aspAgentId": "14702",
+   "endpoint": "https://x402.sharkflow.top/safety_gate",
+   "listed": {
+    "feeAmount": 0.01,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
@@ -1885,23 +1936,6 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 41587,
-   "service": "Luc Trend State",
-   "asp": "Luc Intelligence",
-   "aspAgentId": "14801",
-   "endpoint": "https://intelligence.lucxu.com/v1/trend-state",
-   "listed": {
-    "feeAmount": 0.1,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "GET",
-    "status": 405
-   },
-   "probe": "no_payment_challenge"
-  },
-  {
    "sid": 41549,
    "service": "Luc Daily Asset Brief",
    "asp": "Luc Intelligence",
@@ -1919,11 +1953,11 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 41590,
-   "service": "Luc Correlation State",
+   "sid": 41587,
+   "service": "Luc Trend State",
    "asp": "Luc Intelligence",
    "aspAgentId": "14801",
-   "endpoint": "https://intelligence.lucxu.com/v1/correlation-state",
+   "endpoint": "https://intelligence.lucxu.com/v1/trend-state",
    "listed": {
     "feeAmount": 0.1,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -2004,23 +2038,6 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 36308,
-   "service": "Custos Decision Engine",
-   "asp": "Custos",
-   "aspAgentId": "7327",
-   "endpoint": "https://custosgate.vercel.app/approve",
-   "listed": {
-    "feeAmount": 0.01,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "GET",
-    "status": 404
-   },
-   "probe": "no_payment_challenge"
-  },
-  {
    "sid": 32682,
    "service": "Approval Exposure Check API",
    "asp": "QTrade Guard",
@@ -2038,11 +2055,11 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 32683,
-   "service": "Address Trust Check API",
-   "asp": "QTrade Guard",
-   "aspAgentId": "3884",
-   "endpoint": "https://api.qtrade.top/okx/address-trust",
+   "sid": 36308,
+   "service": "Custos Decision Engine",
+   "asp": "Custos",
+   "aspAgentId": "7327",
+   "endpoint": "https://custosgate.vercel.app/approve",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -2050,7 +2067,7 @@
    },
    "http": {
     "method": "GET",
-    "status": 405
+    "status": 404
    },
    "probe": "no_payment_challenge"
   },
