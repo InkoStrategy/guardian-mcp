@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T20:41:20.262Z",
+ "generatedAt": "2026-12-23T23:35:41.293Z",
  "source": "OKX.AI marketplace (onchainos agent service-match), paid A2MCP services",
  "method": "One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.",
  "totals": {
-  "services": 79,
-  "challenge": 47,
-  "allow": 31,
+  "services": 81,
+  "challenge": 49,
+  "allow": 33,
   "warn": 16,
   "deny": 0,
   "no_challenge": 32,
@@ -924,44 +924,6 @@
    }
   },
   {
-   "sid": 44667,
-   "service": "Perp DEX Market Ranking",
-   "asp": "Perp DEX Watch",
-   "aspAgentId": "14547",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/hl/markets",
-   "listed": {
-    "feeAmount": 0.01,
-    "feeToken": null,
-    "symbol": null
-   },
-   "http": {
-    "method": "GET",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "ALLOW",
-   "reasons": [],
-   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
-   "findings": [],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "10000",
-     "human": "0.01",
-     "listed": "10000"
-    },
-    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
-    "entries": 1
-   }
-  },
-  {
    "sid": 44643,
    "service": "Prediction Market Movers",
    "asp": "Prediction Odds Desk",
@@ -994,6 +956,44 @@
      "atomic": "20000",
      "human": "0.02",
      "listed": "20000"
+    },
+    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 44667,
+   "service": "Perp DEX Market Ranking",
+   "asp": "Perp DEX Watch",
+   "aspAgentId": "14547",
+   "endpoint": "https://macbook-pro.tail05824e.ts.net/hl/markets",
+   "listed": {
+    "feeAmount": 0.01,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "GET",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "10000",
+     "human": "0.01",
+     "listed": "10000"
     },
     "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
     "entries": 1
@@ -1228,6 +1228,44 @@
    }
   },
   {
+   "sid": 36392,
+   "service": "玄学智慧投研",
+   "asp": "玄学交易师 · StarTrade",
+   "aspAgentId": "7514",
+   "endpoint": "https://x402.0xq.uk/agent1",
+   "listed": {
+    "feeAmount": 0.1,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "GET",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.1 USDT0 (100000) on xlayer to 0xfcA3…3b1a for x402.0xq.uk (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "100000",
+     "human": "0.1",
+     "listed": "100000"
+    },
+    "payTo": "0xfcA39c788199A0De3FE5569d16C5091B980b3b1a",
+    "entries": 1
+   }
+  },
+  {
    "sid": 44498,
    "service": "缠论结构分析 · Chan Theory Structure Analysis",
    "asp": "PulseDesk 加密行情台",
@@ -1262,6 +1300,44 @@
      "listed": "50000"
     },
     "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 33714,
+   "service": "Asia Session Regime Report",
+   "asp": "Asia Pulse",
+   "aspAgentId": "5537",
+   "endpoint": "https://asia-pulse.com/okx/report",
+   "listed": {
+    "feeAmount": 0.03,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "GET",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.03 USDT0 (30000) on xlayer to 0xEBE7…C14d for asia-pulse.com (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "30000",
+     "human": "0.03",
+     "listed": "30000"
+    },
+    "payTo": "0xEBE771d3FC1B9D55E3f36ABC9e9c1c45952bC14d",
     "entries": 1
    }
   },
@@ -1456,11 +1532,11 @@
    }
   },
   {
-   "sid": 33686,
-   "service": "DeFi Opportunity Rank API",
+   "sid": 33682,
+   "service": "Yield Pool Risk Score API",
    "asp": "QTrade DeFi Intelligence",
    "aspAgentId": "5570",
-   "endpoint": "https://api.qtrade.top/okx/defi/opportunity-rank",
+   "endpoint": "https://api.qtrade.top/okx/defi/yield-pool-risk",
    "listed": {
     "feeAmount": 0.03,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1494,11 +1570,11 @@
    }
   },
   {
-   "sid": 33682,
-   "service": "Yield Pool Risk Score API",
+   "sid": 33686,
+   "service": "DeFi Opportunity Rank API",
    "asp": "QTrade DeFi Intelligence",
    "aspAgentId": "5570",
-   "endpoint": "https://api.qtrade.top/okx/defi/yield-pool-risk",
+   "endpoint": "https://api.qtrade.top/okx/defi/opportunity-rank",
    "listed": {
     "feeAmount": 0.03,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1608,11 +1684,11 @@
    }
   },
   {
-   "sid": 44626,
-   "service": "Calldata Decoder",
-   "asp": "Wallet Sentry",
-   "aspAgentId": "14564",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/safe/decode",
+   "sid": 44510,
+   "service": "跨链路线报价 · Cross-chain Route Quote",
+   "asp": "ChainLens 链上情报",
+   "aspAgentId": "14566",
+   "endpoint": "https://macbook-pro.tail05824e.ts.net/route/quote",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": null,
@@ -1646,11 +1722,11 @@
    }
   },
   {
-   "sid": 44510,
-   "service": "跨链路线报价 · Cross-chain Route Quote",
-   "asp": "ChainLens 链上情报",
-   "aspAgentId": "14566",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/route/quote",
+   "sid": 44626,
+   "service": "Calldata Decoder",
+   "asp": "Wallet Sentry",
+   "aspAgentId": "14564",
+   "endpoint": "https://macbook-pro.tail05824e.ts.net/safe/decode",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": null,
@@ -2239,23 +2315,6 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 33720,
-   "service": "Long Short Crowding API",
-   "asp": "QTrade Market Pulse",
-   "aspAgentId": "5578",
-   "endpoint": "https://api.qtrade.top/okx/market/long-short-crowding",
-   "listed": {
-    "feeAmount": 0.01,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "GET",
-    "status": 405
-   },
-   "probe": "no_payment_challenge"
-  },
-  {
    "sid": 33719,
    "service": "Open Interest Anomaly API",
    "asp": "QTrade Market Pulse",
@@ -2273,13 +2332,13 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 33722,
-   "service": "Volatility Regime Score API",
+   "sid": 33720,
+   "service": "Long Short Crowding API",
    "asp": "QTrade Market Pulse",
    "aspAgentId": "5578",
-   "endpoint": "https://api.qtrade.top/okx/market/volatility-regime",
+   "endpoint": "https://api.qtrade.top/okx/market/long-short-crowding",
    "listed": {
-    "feeAmount": 0.02,
+    "feeAmount": 0.01,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
@@ -2297,6 +2356,23 @@
    "endpoint": "https://api.qtrade.top/okx/market/liquidation-risk",
    "listed": {
     "feeAmount": 0.03,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
+   },
+   "http": {
+    "method": "GET",
+    "status": 405
+   },
+   "probe": "no_payment_challenge"
+  },
+  {
+   "sid": 33722,
+   "service": "Volatility Regime Score API",
+   "asp": "QTrade Market Pulse",
+   "aspAgentId": "5578",
+   "endpoint": "https://api.qtrade.top/okx/market/volatility-regime",
+   "listed": {
+    "feeAmount": 0.02,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
@@ -2392,13 +2468,13 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 44688,
-   "service": "Event Probability Gap",
+   "sid": 44689,
+   "service": "Binary Net Spread",
    "asp": "QTrade Event Gap",
    "aspAgentId": "16545",
-   "endpoint": "https://api.qtrade.top/okx/gap/reference",
+   "endpoint": "https://api.qtrade.top/okx/gap/net",
    "listed": {
-    "feeAmount": 0.01,
+    "feeAmount": 0.02,
     "feeToken": null,
     "symbol": null
    },
@@ -2409,13 +2485,13 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 44689,
-   "service": "Binary Net Spread",
+   "sid": 44688,
+   "service": "Event Probability Gap",
    "asp": "QTrade Event Gap",
    "aspAgentId": "16545",
-   "endpoint": "https://api.qtrade.top/okx/gap/net",
+   "endpoint": "https://api.qtrade.top/okx/gap/reference",
    "listed": {
-    "feeAmount": 0.02,
+    "feeAmount": 0.01,
     "feeToken": null,
     "symbol": null
    },
@@ -2460,11 +2536,11 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 44575,
-   "service": "Exit Liquidity",
+   "sid": 44576,
+   "service": "Event Comparison",
    "asp": "QTrade Event Intelligence",
    "aspAgentId": "16517",
-   "endpoint": "https://api.qtrade.top/okx/prediction/exit",
+   "endpoint": "https://api.qtrade.top/okx/prediction/compare",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": null,
@@ -2477,11 +2553,11 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 44576,
-   "service": "Event Comparison",
+   "sid": 44575,
+   "service": "Exit Liquidity",
    "asp": "QTrade Event Intelligence",
    "aspAgentId": "16517",
-   "endpoint": "https://api.qtrade.top/okx/prediction/compare",
+   "endpoint": "https://api.qtrade.top/okx/prediction/exit",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": null,

@@ -1,12 +1,12 @@
 # OKX.AI Pay-Safe trust scan
 
-Generated 2026-12-22T20:41:20.262Z. One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.
+Generated 2026-12-23T23:35:41.293Z. One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.
 
 | Metric | Count |
 |---|---|
-| services | 79 |
-| challenge | 47 |
-| allow | 31 |
+| services | 81 |
+| challenge | 49 |
+| allow | 33 |
 | warn | 16 |
 | deny | 0 |
 | no_challenge | 32 |
@@ -65,26 +65,28 @@ Generated 2026-12-22T20:41:20.262Z. One unpaid request per endpoint to capture t
 | ALLOW | Japan Market Ledger (sid 38405) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Prediction Market Search (sid 44642) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | 市场脉搏评分 · Market Pulse Score (sid 44500) | 0.01  | 0.01 USDT0 on eip155:196 |  |
-| ALLOW | Perp DEX Market Ranking (sid 44667) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | Prediction Market Movers (sid 44643) | 0.02  | 0.02 USDT0 on eip155:196 |  |
+| ALLOW | Perp DEX Market Ranking (sid 44667) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | Market Mood Now (sid 44661) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | 交易委员会信号 · Trading Council Signal (sid 44502) | 0.1  | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | 金库信号模型组合 · Vault Signals Model Portfolio (sid 44503) | 0.05  | 0.05 USDT0 on eip155:196 |  |
 | ALLOW | Korea Defense Chain Analysis (sid 35435) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Korea Power Chain Analysis (sid 35436) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Crypto analysis team (sid 36980) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
+| ALLOW | 玄学智慧投研 (sid 36392) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | 缠论结构分析 · Chan Theory Structure Analysis (sid 44498) | 0.05  | 0.05 USDT0 on eip155:196 |  |
+| ALLOW | Asia Session Regime Report (sid 33714) | 0.03 USDT | 0.03 USDT0 on eip155:196 |  |
 | ALLOW | Candlestick Star (sid 36978) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Latest Crypto Headlines (sid 44665) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | 加密新闻简报 · Crypto News Brief (sid 44509) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | OFAC Sanctions Screen (sid 44629) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | Crypto Options Volatility Snapshot (sid 44636) | 0.02  | 0.02 USDT0 on eip155:196 |  |
-| ALLOW | DeFi Opportunity Rank API (sid 33686) | 0.03 USDT | 0.03 USDT0 on eip155:196 |  |
 | ALLOW | Yield Pool Risk Score API (sid 33682) | 0.03 USDT | 0.03 USDT0 on eip155:196 |  |
+| ALLOW | DeFi Opportunity Rank API (sid 33686) | 0.03 USDT | 0.03 USDT0 on eip155:196 |  |
 | ALLOW | DeFi Yield Finder with Risk Flags (sid 44640) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | Perp Wallet Position Check (sid 44668) | 0.02  | 0.02 USDT0 on eip155:196 |  |
-| ALLOW | Calldata Decoder (sid 44626) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | 跨链路线报价 · Cross-chain Route Quote (sid 44510) | 0.01  | 0.01 USDT0 on eip155:196 |  |
+| ALLOW | Calldata Decoder (sid 44626) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | Signature Request Check (sid 44630) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | Token Approval Audit (sid 44628) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | Headline Keyword Search (sid 44666) | 0.01  | 0.01 USDT0 on eip155:196 |  |
@@ -109,18 +111,18 @@ Generated 2026-12-22T20:41:20.262Z. One unpaid request per endpoint to capture t
 | no_payment_challenge | Luc Correlation State (sid 41590) | 0.1 USDT | — |  |
 | no_payment_challenge | Chain Momentum API (sid 33684) | 0.01 USDT | — |  |
 | no_payment_challenge | Custos Decision Engine (sid 36308) | 0.01 USDT | — |  |
-| no_payment_challenge | Long Short Crowding API (sid 33720) | 0.01 USDT | — |  |
 | no_payment_challenge | Open Interest Anomaly API (sid 33719) | 0.02 USDT | — |  |
-| no_payment_challenge | Volatility Regime Score API (sid 33722) | 0.02 USDT | — |  |
+| no_payment_challenge | Long Short Crowding API (sid 33720) | 0.01 USDT | — |  |
 | no_payment_challenge | Liquidation Risk Pulse API (sid 33721) | 0.03 USDT | — |  |
+| no_payment_challenge | Volatility Regime Score API (sid 33722) | 0.02 USDT | — |  |
 | no_payment_challenge | CEX Price Divergence API (sid 33723) | 0.01 USDT | — |  |
 | no_payment_challenge | Trend Strength Score API (sid 33724) | 0.02 USDT | — |  |
 | no_payment_challenge | Breakout Fakeout Risk API (sid 33725) | 0.02 USDT | — |  |
 | no_payment_challenge | Protocol Health Score API (sid 33681) | 0.02 USDT | — |  |
 | no_payment_challenge | Check Yield (sid 33550) | 0.1 USDT | — |  |
-| no_payment_challenge | Event Probability Gap (sid 44688) | 0.01  | — |  |
 | no_payment_challenge | Binary Net Spread (sid 44689) | 0.02  | — |  |
+| no_payment_challenge | Event Probability Gap (sid 44688) | 0.01  | — |  |
 | no_payment_challenge | Rule Ambiguity (sid 44574) | 0.01  | — |  |
 | no_payment_challenge | Resolution Evidence (sid 44573) | 0.01  | — |  |
-| no_payment_challenge | Exit Liquidity (sid 44575) | 0.01  | — |  |
 | no_payment_challenge | Event Comparison (sid 44576) | 0.01  | — |  |
+| no_payment_challenge | Exit Liquidity (sid 44575) | 0.01  | — |  |
