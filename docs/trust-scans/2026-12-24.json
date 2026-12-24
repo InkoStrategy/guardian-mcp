@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-23T23:35:41.293Z",
+ "generatedAt": "2026-12-24T11:59:24.704Z",
  "source": "OKX.AI marketplace (onchainos agent service-match), paid A2MCP services",
  "method": "One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.",
  "totals": {
   "services": 81,
-  "challenge": 49,
-  "allow": 33,
-  "warn": 16,
+  "challenge": 51,
+  "allow": 38,
+  "warn": 13,
   "deny": 0,
-  "no_challenge": 32,
+  "no_challenge": 30,
   "unreachable": 0,
   "invalid": 0
  },
  "reasons": {
-  "fresh_recipient": 9,
+  "fresh_recipient": 6,
   "eip712_domain_mismatch": 5,
   "endpoint_domain_suspicious": 1,
   "multiple_payees": 1
@@ -302,53 +302,6 @@
    }
   },
   {
-   "sid": 31680,
-   "service": "Website Growth Audit",
-   "asp": "Revel",
-   "aspAgentId": "4750",
-   "endpoint": "https://tryrevel.xyz/api/mcp",
-   "listed": {
-    "feeAmount": 0.35,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "POST",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "WARN",
-   "reasons": [
-    "fresh_recipient"
-   ],
-   "summary": "Payment of 0.35 USDT0 (350000) on xlayer to 0xA7a2…4591 for tryrevel.xyz (accepts[0], exact). WARN: fresh_recipient.",
-   "findings": [
-    {
-     "code": "fresh_recipient",
-     "severity": "WARN",
-     "subject": "payTo",
-     "message": "0xA7a2a00D24982c9eBeB16effFd58cEB5DfC94591 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
-    }
-   ],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "350000",
-     "human": "0.35",
-     "listed": "350000"
-    },
-    "payTo": "0xA7a2a00D24982c9eBeB16effFd58cEB5DfC94591",
-    "entries": 1
-   }
-  },
-  {
    "sid": 33556,
    "service": "Fusion Strategy Analysis",
    "asp": "DoraFusion AI",
@@ -584,53 +537,6 @@
    }
   },
   {
-   "sid": 34718,
-   "service": "Sniffer Deep Report",
-   "asp": "Sniffer",
-   "aspAgentId": "6149",
-   "endpoint": "https://sniffer-alpha.duckdns.org/report",
-   "listed": {
-    "feeAmount": 1.99,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "GET",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "WARN",
-   "reasons": [
-    "fresh_recipient"
-   ],
-   "summary": "Payment of 1.99 USDT0 (1990000) on xlayer to 0x94D5…686C for sniffer-alpha.duckdns.org (accepts[0], exact). WARN: fresh_recipient.",
-   "findings": [
-    {
-     "code": "fresh_recipient",
-     "severity": "WARN",
-     "subject": "payTo",
-     "message": "0x94D53c7814Be8D40f9196551bC598DDce47F686C has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
-    }
-   ],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "1990000",
-     "human": "1.99",
-     "listed": "1990000"
-    },
-    "payTo": "0x94D53c7814Be8D40f9196551bC598DDce47F686C",
-    "entries": 1
-   }
-  },
-  {
    "sid": 34717,
    "service": "Sniffer Risk Check",
    "asp": "Sniffer",
@@ -678,15 +584,15 @@
    }
   },
   {
-   "sid": 40892,
-   "service": "Closure Calendar",
-   "asp": "Curb",
-   "aspAgentId": "13869",
-   "endpoint": "https://api.curb.markets/v1/closure-calendar",
+   "sid": 34718,
+   "service": "Sniffer Deep Report",
+   "asp": "Sniffer",
+   "aspAgentId": "6149",
+   "endpoint": "https://sniffer-alpha.duckdns.org/report",
    "listed": {
-    "feeAmount": 0.01,
-    "feeToken": null,
-    "symbol": null
+    "feeAmount": 1.99,
+    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+    "symbol": "USDT"
    },
    "http": {
     "method": "GET",
@@ -697,13 +603,13 @@
    "reasons": [
     "fresh_recipient"
    ],
-   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x277c…6068 for api.curb.markets (accepts[0], exact). WARN: fresh_recipient.",
+   "summary": "Payment of 1.99 USDT0 (1990000) on xlayer to 0x94D5…686C for sniffer-alpha.duckdns.org (accepts[0], exact). WARN: fresh_recipient.",
    "findings": [
     {
      "code": "fresh_recipient",
      "severity": "WARN",
      "subject": "payTo",
-     "message": "0x277cA91276A3801667B76C97Da3872Ccb6E96068 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
+     "message": "0x94D53c7814Be8D40f9196551bC598DDce47F686C has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
     }
    ],
    "challenge": {
@@ -716,58 +622,11 @@
      "canonical": true
     },
     "amount": {
-     "atomic": "10000",
-     "human": "0.01",
-     "listed": "10000"
+     "atomic": "1990000",
+     "human": "1.99",
+     "listed": "1990000"
     },
-    "payTo": "0x277cA91276A3801667B76C97Da3872Ccb6E96068",
-    "entries": 1
-   }
-  },
-  {
-   "sid": 40894,
-   "service": "Closure Discount by Duration",
-   "asp": "Curb",
-   "aspAgentId": "13869",
-   "endpoint": "https://api.curb.markets/v1/discount-curve",
-   "listed": {
-    "feeAmount": 0.1,
-    "feeToken": null,
-    "symbol": null
-   },
-   "http": {
-    "method": "GET",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "WARN",
-   "reasons": [
-    "fresh_recipient"
-   ],
-   "summary": "Payment of 0.1 USDT0 (100000) on xlayer to 0x277c…6068 for api.curb.markets (accepts[0], exact). WARN: fresh_recipient.",
-   "findings": [
-    {
-     "code": "fresh_recipient",
-     "severity": "WARN",
-     "subject": "payTo",
-     "message": "0x277cA91276A3801667B76C97Da3872Ccb6E96068 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this."
-    }
-   ],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "100000",
-     "human": "0.1",
-     "listed": "100000"
-    },
-    "payTo": "0x277cA91276A3801667B76C97Da3872Ccb6E96068",
+    "payTo": "0x94D53c7814Be8D40f9196551bC598DDce47F686C",
     "entries": 1
    }
   },
@@ -844,44 +703,6 @@
      "listed": "100000"
     },
     "payTo": "0xEBE771d3FC1B9D55E3f36ABC9e9c1c45952bC14d",
-    "entries": 1
-   }
-  },
-  {
-   "sid": 44642,
-   "service": "Prediction Market Search",
-   "asp": "Prediction Odds Desk",
-   "aspAgentId": "14559",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/poly/search",
-   "listed": {
-    "feeAmount": 0.01,
-    "feeToken": null,
-    "symbol": null
-   },
-   "http": {
-    "method": "GET",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "ALLOW",
-   "reasons": [],
-   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
-   "findings": [],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "10000",
-     "human": "0.01",
-     "listed": "10000"
-    },
-    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
     "entries": 1
    }
   },
@@ -967,6 +788,44 @@
    "asp": "Perp DEX Watch",
    "aspAgentId": "14547",
    "endpoint": "https://macbook-pro.tail05824e.ts.net/hl/markets",
+   "listed": {
+    "feeAmount": 0.01,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "GET",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "10000",
+     "human": "0.01",
+     "listed": "10000"
+    },
+    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 44642,
+   "service": "Prediction Market Search",
+   "asp": "Prediction Odds Desk",
+   "aspAgentId": "14559",
+   "endpoint": "https://macbook-pro.tail05824e.ts.net/poly/search",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": null,
@@ -1266,6 +1125,44 @@
    }
   },
   {
+   "sid": 42126,
+   "service": "Contract DeepLint — Deep Contract Static Analysis",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/deep-lint",
+   "listed": {
+    "feeAmount": 0.05,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "MCP tools/call contract_deep_lint",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "50000",
+     "human": "0.05",
+     "listed": "50000"
+    },
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
+    "entries": 1
+   }
+  },
+  {
    "sid": 44498,
    "service": "缠论结构分析 · Chan Theory Structure Analysis",
    "asp": "PulseDesk 加密行情台",
@@ -1300,6 +1197,44 @@
      "listed": "50000"
     },
     "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 41735,
+   "service": "Token QuickScan (EVM)",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp",
+   "listed": {
+    "feeAmount": 0.05,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "MCP tools/call token_quickscan",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.05 USDT0 (50000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "50000",
+     "human": "0.05",
+     "listed": "50000"
+    },
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
     "entries": 1
    }
   },
@@ -1380,44 +1315,6 @@
    }
   },
   {
-   "sid": 44665,
-   "service": "Latest Crypto Headlines",
-   "asp": "Crypto Headline Wire",
-   "aspAgentId": "14548",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/news/latest",
-   "listed": {
-    "feeAmount": 0.01,
-    "feeToken": null,
-    "symbol": null
-   },
-   "http": {
-    "method": "GET",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "ALLOW",
-   "reasons": [],
-   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
-   "findings": [],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "10000",
-     "human": "0.01",
-     "listed": "10000"
-    },
-    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
-    "entries": 1
-   }
-  },
-  {
    "sid": 44509,
    "service": "加密新闻简报 · Crypto News Brief",
    "asp": "ChainLens 链上情报",
@@ -1450,6 +1347,44 @@
      "atomic": "20000",
      "human": "0.02",
      "listed": "20000"
+    },
+    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 44665,
+   "service": "Latest Crypto Headlines",
+   "asp": "Crypto Headline Wire",
+   "aspAgentId": "14548",
+   "endpoint": "https://macbook-pro.tail05824e.ts.net/news/latest",
+   "listed": {
+    "feeAmount": 0.01,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "GET",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "10000",
+     "human": "0.01",
+     "listed": "10000"
     },
     "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
     "entries": 1
@@ -1494,13 +1429,13 @@
    }
   },
   {
-   "sid": 44636,
-   "service": "Crypto Options Volatility Snapshot",
-   "asp": "Options Vol Radar",
-   "aspAgentId": "14562",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/opt/vol",
+   "sid": 44666,
+   "service": "Headline Keyword Search",
+   "asp": "Crypto Headline Wire",
+   "aspAgentId": "14548",
+   "endpoint": "https://macbook-pro.tail05824e.ts.net/news/search",
    "listed": {
-    "feeAmount": 0.02,
+    "feeAmount": 0.01,
     "feeToken": null,
     "symbol": null
    },
@@ -1511,7 +1446,7 @@
    "probe": "challenge",
    "verdict": "ALLOW",
    "reasons": [],
-   "summary": "Payment of 0.02 USDT0 (20000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
+   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
    "findings": [],
    "challenge": {
     "network": "eip155:196",
@@ -1523,20 +1458,20 @@
      "canonical": true
     },
     "amount": {
-     "atomic": "20000",
-     "human": "0.02",
-     "listed": "20000"
+     "atomic": "10000",
+     "human": "0.01",
+     "listed": "10000"
     },
     "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
     "entries": 1
    }
   },
   {
-   "sid": 33682,
-   "service": "Yield Pool Risk Score API",
+   "sid": 33686,
+   "service": "DeFi Opportunity Rank API",
    "asp": "QTrade DeFi Intelligence",
    "aspAgentId": "5570",
-   "endpoint": "https://api.qtrade.top/okx/defi/yield-pool-risk",
+   "endpoint": "https://api.qtrade.top/okx/defi/opportunity-rank",
    "listed": {
     "feeAmount": 0.03,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1570,11 +1505,11 @@
    }
   },
   {
-   "sid": 33686,
-   "service": "DeFi Opportunity Rank API",
+   "sid": 33682,
+   "service": "Yield Pool Risk Score API",
    "asp": "QTrade DeFi Intelligence",
    "aspAgentId": "5570",
-   "endpoint": "https://api.qtrade.top/okx/defi/opportunity-rank",
+   "endpoint": "https://api.qtrade.top/okx/defi/yield-pool-risk",
    "listed": {
     "feeAmount": 0.03,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
@@ -1642,6 +1577,44 @@
      "listed": "20000"
     },
     "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 44129,
+   "service": "SafeCheck — Multisig / Safe Wallet Inspector",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/safe-check",
+   "listed": {
+    "feeAmount": 0.02,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "MCP tools/call safe_check",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.02 USDT0 (20000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "20000",
+     "human": "0.02",
+     "listed": "20000"
+    },
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
     "entries": 1
    }
   },
@@ -1836,44 +1809,6 @@
    }
   },
   {
-   "sid": 44666,
-   "service": "Headline Keyword Search",
-   "asp": "Crypto Headline Wire",
-   "aspAgentId": "14548",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/news/search",
-   "listed": {
-    "feeAmount": 0.01,
-    "feeToken": null,
-    "symbol": null
-   },
-   "http": {
-    "method": "GET",
-    "status": 402
-   },
-   "probe": "challenge",
-   "verdict": "ALLOW",
-   "reasons": [],
-   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
-   "findings": [],
-   "challenge": {
-    "network": "eip155:196",
-    "scheme": "exact",
-    "asset": {
-     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
-     "symbol": "USDT0",
-     "decimals": 6,
-     "canonical": true
-    },
-    "amount": {
-     "atomic": "10000",
-     "human": "0.01",
-     "listed": "10000"
-    },
-    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
-    "entries": 1
-   }
-  },
-  {
    "sid": 35434,
    "service": "Korea Semiconductor Chain",
    "asp": "Asia Pulse",
@@ -1912,24 +1847,24 @@
    }
   },
   {
-   "sid": 44627,
-   "service": "Transaction Dry-Run",
-   "asp": "Wallet Sentry",
-   "aspAgentId": "14564",
-   "endpoint": "https://macbook-pro.tail05824e.ts.net/safe/simulate",
+   "sid": 41750,
+   "service": "SignGuard — EIP-712 Signing Risk Explainer",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/sign-guard",
    "listed": {
     "feeAmount": 0.02,
     "feeToken": null,
     "symbol": null
    },
    "http": {
-    "method": "GET",
+    "method": "MCP tools/call sign_guard",
     "status": 402
    },
    "probe": "challenge",
    "verdict": "ALLOW",
    "reasons": [],
-   "summary": "Payment of 0.02 USDT0 (20000) on xlayer to 0x636b…f86e for macbook-pro.tail05824e.ts.net (accepts[0], exact). No risk rules triggered.",
+   "summary": "Payment of 0.02 USDT0 (20000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
    "findings": [],
    "challenge": {
     "network": "eip155:196",
@@ -1945,7 +1880,45 @@
      "human": "0.02",
      "listed": "20000"
     },
-    "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 44132,
+   "service": "BridgeQuote — Cross-Chain Route Quote",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/bridge-quote",
+   "listed": {
+    "feeAmount": 0.01,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "MCP tools/call bridge_quote",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "10000",
+     "human": "0.01",
+     "listed": "10000"
+    },
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
     "entries": 1
    }
   },
@@ -1984,6 +1957,82 @@
      "listed": "10000"
     },
     "payTo": "0x636b5c455958e68BCc5eB196B7B7fd3CB666f86e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 41751,
+   "service": "Address Profile — Multi-Chain Address Dossier",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/address-profile",
+   "listed": {
+    "feeAmount": 0.02,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "MCP tools/call address_profile",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.02 USDT0 (20000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "20000",
+     "human": "0.02",
+     "listed": "20000"
+    },
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
+    "entries": 1
+   }
+  },
+  {
+   "sid": 42308,
+   "service": "Gas Lens — Multi-Chain Fee Snapshot",
+   "asp": "TokenLens Research",
+   "aspAgentId": "15135",
+   "endpoint": "https://token-quickscan.thangthainz.workers.dev/mcp/gas-lens",
+   "listed": {
+    "feeAmount": 0.01,
+    "feeToken": null,
+    "symbol": null
+   },
+   "http": {
+    "method": "MCP tools/call gas_lens",
+    "status": 402
+   },
+   "probe": "challenge",
+   "verdict": "ALLOW",
+   "reasons": [],
+   "summary": "Payment of 0.01 USDT0 (10000) on xlayer to 0x5A30…d78e for token-quickscan.thangthainz.workers.dev (accepts[0], exact). No risk rules triggered.",
+   "findings": [],
+   "challenge": {
+    "network": "eip155:196",
+    "scheme": "exact",
+    "asset": {
+     "address": "0x779Ded0c9e1022225f8E0630b35a9b54bE713736",
+     "symbol": "USDT0",
+     "decimals": 6,
+     "canonical": true
+    },
+    "amount": {
+     "atomic": "10000",
+     "human": "0.01",
+     "listed": "10000"
+    },
+    "payTo": "0x5A30c439a60b26ba429D86142a3F0b0697Bcd78e",
     "entries": 1
    }
   },
@@ -2135,40 +2184,6 @@
    "endpoint": "https://api.qtrade.top/okx/address-trust",
    "listed": {
     "feeAmount": 0.01,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "GET",
-    "status": 405
-   },
-   "probe": "no_payment_challenge"
-  },
-  {
-   "sid": 32682,
-   "service": "Approval Exposure Check API",
-   "asp": "QTrade Guard",
-   "aspAgentId": "3884",
-   "endpoint": "https://api.qtrade.top/okx/approval-exposure",
-   "listed": {
-    "feeAmount": 0.02,
-    "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
-    "symbol": "USDT"
-   },
-   "http": {
-    "method": "GET",
-    "status": 405
-   },
-   "probe": "no_payment_challenge"
-  },
-  {
-   "sid": 32684,
-   "service": "Token Tradeability Check API",
-   "asp": "QTrade Guard",
-   "aspAgentId": "3884",
-   "endpoint": "https://api.qtrade.top/okx/token-tradeability",
-   "listed": {
-    "feeAmount": 0.03,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
@@ -2434,13 +2449,13 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 33681,
-   "service": "Protocol Health Score API",
-   "asp": "QTrade DeFi Intelligence",
-   "aspAgentId": "5570",
-   "endpoint": "https://api.qtrade.top/okx/defi/protocol-health",
+   "sid": 33718,
+   "service": "Funding Rate Stress Score API",
+   "asp": "QTrade Market Pulse",
+   "aspAgentId": "5578",
+   "endpoint": "https://api.qtrade.top/okx/market/funding-stress",
    "listed": {
-    "feeAmount": 0.02,
+    "feeAmount": 0.01,
     "feeToken": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
     "symbol": "USDT"
    },
@@ -2536,11 +2551,11 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 44576,
-   "service": "Event Comparison",
+   "sid": 44575,
+   "service": "Exit Liquidity",
    "asp": "QTrade Event Intelligence",
    "aspAgentId": "16517",
-   "endpoint": "https://api.qtrade.top/okx/prediction/compare",
+   "endpoint": "https://api.qtrade.top/okx/prediction/exit",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": null,
@@ -2553,11 +2568,11 @@
    "probe": "no_payment_challenge"
   },
   {
-   "sid": 44575,
-   "service": "Exit Liquidity",
+   "sid": 44576,
+   "service": "Event Comparison",
    "asp": "QTrade Event Intelligence",
    "aspAgentId": "16517",
-   "endpoint": "https://api.qtrade.top/okx/prediction/exit",
+   "endpoint": "https://api.qtrade.top/okx/prediction/compare",
    "listed": {
     "feeAmount": 0.01,
     "feeToken": null,
