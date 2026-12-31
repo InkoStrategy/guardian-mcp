@@ -1,16 +1,16 @@
 # OKX.AI Pay-Safe trust scan
 
-Generated 2026-12-30T13:21:05.658Z. One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.
+Generated 2026-12-31T08:01:13.819Z. One unpaid request per endpoint to capture the x402 challenge; Pay-Safe /check-payment against the listing. No payments, no signatures.
 
 | Metric | Count |
 |---|---|
 | services | 76 |
-| challenge | 39 |
-| allow | 27 |
+| challenge | 42 |
+| allow | 30 |
 | warn | 12 |
 | deny | 0 |
-| no_challenge | 33 |
-| unreachable | 4 |
+| no_challenge | 34 |
+| unreachable | 0 |
 | invalid | 0 |
 
 ## Reasons
@@ -30,8 +30,8 @@ Generated 2026-12-30T13:21:05.658Z. One unpaid request per endpoint to capture t
 - **WARN eip712_domain_mismatch** in Commodity Top & Bottom Signal (sid 34606): extra declares the EIP-712 domain name "USDT₀" version "1", but the USDT0 contract on xlayer uses name "USD₮0" version "1" (its DOMAIN_SEPARATOR 0xd591d9ba… matches only that pair). A TransferWithAuthorization signed with the declared domain will not verify on-chain.
 - **WARN eip712_domain_mismatch** in US Stock Top / Bottom Signal (sid 34150): extra declares the EIP-712 domain name "USDT₀" version "1", but the USDT0 contract on xlayer uses name "USD₮0" version "1" (its DOMAIN_SEPARATOR 0xd591d9ba… matches only that pair). A TransferWithAuthorization signed with the declared domain will not verify on-chain.
 - **WARN endpoint_domain_suspicious** in Fusion Strategy Analysis (sid 33556): okxaiagent.vercel.app matches a phishing pattern (brand_impersonation): Hostname contains the brand "okx" but is not an official okx domain. It is the endpoint named in the listing.
-- **WARN fresh_recipient** in Narrative radar (sid 44914): 0x804925045eF05b8983a78eF7Bb630a8dbf60F2f4 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this.
 - **WARN fresh_recipient** in Crypto attention overview (sid 44911): 0x804925045eF05b8983a78eF7Bb630a8dbf60F2f4 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this.
+- **WARN fresh_recipient** in Narrative radar (sid 44914): 0x804925045eF05b8983a78eF7Bb630a8dbf60F2f4 has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this.
 - **WARN eip712_domain_mismatch** in RoseIntel Evidence API (sid 17723): extra declares the EIP-712 domain name "USD₮0" version "2", but the USDT0 contract on xlayer uses name "USD₮0" version "1" (its DOMAIN_SEPARATOR 0xd591d9ba… matches only that pair). A TransferWithAuthorization signed with the declared domain will not verify on-chain.
 - **WARN multiple_payees** in Commitment Verification (sid 38350): accepts[] pays 2 different recipients.
 - **WARN fresh_recipient** in Sniffer Deep Report (sid 34718): 0x94D53c7814Be8D40f9196551bC598DDce47F686C has no transaction history and zero balance. Verify it out-of-band; typos and address poisoning look exactly like this.
@@ -47,8 +47,8 @@ Generated 2026-12-30T13:21:05.658Z. One unpaid request per endpoint to capture t
 | WARN | Commodity Top & Bottom Signal (sid 34606) | 0.01 USDT | 0.01 USDT0 on eip155:196 | eip712_domain_mismatch |
 | WARN | US Stock Top / Bottom Signal (sid 34150) | 0.01 USDT | 0.01 USDT0 on eip155:196 | eip712_domain_mismatch |
 | WARN | Fusion Strategy Analysis (sid 33556) | 1 USDT | 0.01 USDT0 on eip155:196 | endpoint_domain_suspicious |
-| WARN | Narrative radar (sid 44914) | 0.01  | 0.01 USDT0 on eip155:196 | fresh_recipient |
 | WARN | Crypto attention overview (sid 44911) | 0.01  | 0.01 USDT0 on eip155:196 | fresh_recipient |
+| WARN | Narrative radar (sid 44914) | 0.01  | 0.01 USDT0 on eip155:196 | fresh_recipient |
 | WARN | RoseIntel Evidence API (sid 17723) | 0.5 USDT | 0.5 USDT0 on eip155:196 | eip712_domain_mismatch |
 | WARN | Commitment Verification (sid 38350) | 1 USDT | 1 USDT0 on eip155:196 | multiple_payees |
 | WARN | Sniffer Deep Report (sid 34718) | 1.99 USDT | 1.99 USDT0 on eip155:196 | fresh_recipient |
@@ -56,45 +56,45 @@ Generated 2026-12-30T13:21:05.658Z. One unpaid request per endpoint to capture t
 | ALLOW | Market Regime Read (sid 16720) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | Japan Market Ledger (sid 38405) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Multi-Asset Trade-Call Scan (sid 16721) | 0.02  | 0.02 USDT0 on eip155:196 |  |
+| ALLOW | 市场脉搏评分 · Market Pulse Score (sid 44500) | 0.01  | 0.01 USDT0 on eip155:196 |  |
+| ALLOW | Prediction Market Movers (sid 44643) | 0.02  | 0.02 USDT0 on eip155:196 |  |
+| ALLOW | Perp DEX Market Ranking (sid 44667) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | Market Mood Now (sid 44661) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | 交易委员会信号 · Trading Council Signal (sid 44502) | 0.1  | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | 金库信号模型组合 · Vault Signals Model Portfolio (sid 44503) | 0.05  | 0.05 USDT0 on eip155:196 |  |
-| ALLOW | Korea Power Chain Analysis (sid 35436) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Korea Defense Chain Analysis (sid 35435) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Crypto analysis team (sid 36980) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
-| ALLOW | 交易洞察分析 (sid 36394) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
+| ALLOW | Korea Power Chain Analysis (sid 35436) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Contract DeepLint — Deep Contract Static Analysis (sid 42126) | 0.05  | 0.05 USDT0 on eip155:196 |  |
+| ALLOW | 交易洞察分析 (sid 36394) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | 缠论结构分析 · Chan Theory Structure Analysis (sid 44498) | 0.05  | 0.05 USDT0 on eip155:196 |  |
 | ALLOW | Token QuickScan (EVM) (sid 41735) | 0.05  | 0.05 USDT0 on eip155:196 |  |
-| ALLOW | Candlestick Star (sid 36978) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | Latest Crypto Headlines (sid 44665) | 0.01  | 0.01 USDT0 on eip155:196 |  |
+| ALLOW | Candlestick Star (sid 36978) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | 加密新闻简报 · Crypto News Brief (sid 44509) | 0.02  | 0.02 USDT0 on eip155:196 |  |
-| ALLOW | Yield Pool Risk Score API (sid 33682) | 0.03 USDT | 0.03 USDT0 on eip155:196 |  |
 | ALLOW | DeFi Opportunity Rank API (sid 33686) | 0.03 USDT | 0.03 USDT0 on eip155:196 |  |
+| ALLOW | Yield Pool Risk Score API (sid 33682) | 0.03 USDT | 0.03 USDT0 on eip155:196 |  |
 | ALLOW | DeFi Yield Finder with Risk Flags (sid 44640) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | SafeCheck — Multisig / Safe Wallet Inspector (sid 44129) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | Korea Semiconductor Chain (sid 35434) | 0.1 USDT | 0.1 USDT0 on eip155:196 |  |
 | ALLOW | SignGuard — EIP-712 Signing Risk Explainer (sid 41750) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | BridgeQuote — Cross-Chain Route Quote (sid 44132) | 0.01  | 0.01 USDT0 on eip155:196 |  |
 | ALLOW | Fear & Greed History (sid 44662) | 0.01  | 0.01 USDT0 on eip155:196 |  |
-| ALLOW | Address Profile — Multi-Chain Address Dossier (sid 41751) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | Gas Lens — Multi-Chain Fee Snapshot (sid 42308) | 0.01  | 0.01 USDT0 on eip155:196 |  |
+| ALLOW | Address Profile — Multi-Chain Address Dossier (sid 41751) | 0.02  | 0.02 USDT0 on eip155:196 |  |
 | ALLOW | Contract Explainer EN/AR (sid 44337) | 0.03  | 0.03 USDT0 on eip155:196 |  |
 | no_payment_challenge | Luc Market Regime (sid 41586) | 0.1 USDT | — |  |
-| unreachable | 市场脉搏评分 · Market Pulse Score (sid 44500) | 0.01  | — | fetch failed |
-| unreachable | Prediction Market Search (sid 44642) | 0.01  | — | fetch failed |
-| unreachable | Prediction Market Movers (sid 44643) | 0.02  | — | fetch failed |
-| unreachable | Perp DEX Market Ranking (sid 44667) | 0.01  | — | fetch failed |
+| no_payment_challenge | Prediction Market Search (sid 44642) | 0.01  | — |  |
 | no_payment_challenge | 美股AI半导体5分钟信号日报 (sid 39799) | 2.98 USDT | — |  |
 | no_payment_challenge | Token Security Pulse (sid 40595) | 0.01 USDT | — |  |
 | no_payment_challenge | Funding Persistence (sid 44564) | 0.01  | — |  |
-| no_payment_challenge | Address Trust Check API (sid 32683) | 0.01 USDT | — |  |
 | no_payment_challenge | URL Drain Risk API (sid 32686) | 0.02 USDT | — |  |
+| no_payment_challenge | Address Trust Check API (sid 32683) | 0.01 USDT | — |  |
 | no_payment_challenge | MistEye Security Gate Scan (sid 17126) | 0.0001 USDT | — |  |
 | no_payment_challenge | Stablecoin Peg Risk API (sid 33683) | 0.02 USDT | — |  |
 | no_payment_challenge | Luc Trend State (sid 41587) | 0.1 USDT | — |  |
-| no_payment_challenge | Token Risk Gate (sid 41527) | 0.01 USDT | — |  |
 | no_payment_challenge | Luc Daily Asset Brief (sid 41549) | 0.1 USDT | — |  |
+| no_payment_challenge | Token Risk Gate (sid 41527) | 0.01 USDT | — |  |
 | no_payment_challenge | Luc Correlation State (sid 41590) | 0.1 USDT | — |  |
 | no_payment_challenge | OFAC Sanctions Screen (sid 44629) | 0.01  | — |  |
 | no_payment_challenge | Chain Momentum API (sid 33684) | 0.01 USDT | — |  |
